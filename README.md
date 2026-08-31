@@ -41,7 +41,7 @@
 需要 Xcode Command Line Tools。克隆仓库后运行：
 
 ```bash
-./build.sh
+bash build.sh
 ```
 
 构建产物位于 `dist/CodexQuotaPet.app`。脚本会使用本机 Swift 编译器，并进行本地 ad-hoc 签名。
